@@ -1,2 +1,2 @@
-(wiki/)
-[Names](wiki/Names)
+* [Home](wiki/)
+* [Names](wiki/Names)
