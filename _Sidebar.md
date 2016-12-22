@@ -1,1 +1,2 @@
-Sidebar
+(wiki/)
+[Names](wiki/Names)
